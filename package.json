@@ -1,0 +1,18 @@
+{
+  "name": "siakad-iaini-s1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIAKAD IAINI Program Sarjana S1 Android app",
+  "scripts": {
+    "android": "cap run android",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

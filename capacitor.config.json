@@ -1,0 +1,19 @@
+{
+  "appId": "ac.id.iaini.siakad",
+  "appName": "SIAKAD IAINI",
+  "webDir": "www",
+  "server": {
+    "url": "https://script.google.com/macros/s/AKfycbzv8qn8639J3feHlPL9qI26uTlPIwhgBedaLxOQWhanLyGkh-n4_Yx3cejF8lTM8Gr5Hg/exec",
+    "cleartext": false,
+    "allowNavigation": [
+      "script.google.com",
+      "*.googleusercontent.com",
+      "accounts.google.com",
+      "drive.google.com",
+      "docs.google.com",
+      "s.id",
+      "iaini.ac.id",
+      "*.iaini.ac.id"
+    ]
+  }
+}
